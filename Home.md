@@ -4,6 +4,6 @@ Welcome to the ansible-role-ruby wiki!
 
 You need remove following file/directory before rebuild.
 
-* Previously installed ruby executable (/usr/local/bin/ruby) 
-* /root/ruby-{ruby_version}/ (directory)
-* /root/ruby-{ruby_version}.tar.gz
+* Previously installed ruby executable (`/usr/local/bin/ruby`) 
+* `/root/ruby-{ruby_version}/` (directory)
+* `/root/ruby-{ruby_version}.tar.gz`
